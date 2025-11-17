@@ -35,6 +35,7 @@ func calculateHexVertices(parentX int, parentY int, radius int) {
 	for i := range 5 {
 		offsetX := float64(radius) * math.Cos(math.Pi/3.0*float64(i))
 		offsetY := float64(radius) * math.Sin(math.Pi/3.0*float64(i))
+		panic("todo")
 		NewVertex()
 	}
 }
